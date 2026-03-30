@@ -12,6 +12,10 @@
 
 Apple Notes MCP Server provides seamless integration of Apple Notes with any MCP-compatible client. It enables full note automation — including creating, reading, updating, and deleting notes — through a simple and secure AppleScript API layer.
 
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/henilcalagiya-mcp-apple-notes).
+
 ## Features
 
 * **Full CRUD support** for Apple Notes (Create, Read, Update, Delete)
